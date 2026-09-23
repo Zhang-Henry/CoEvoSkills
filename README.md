@@ -216,7 +216,7 @@ the released package from `/app/environment/skills/*/SKILL.md`, expose no
 background document, keep the Skill immutable during the run, and execute the
 canonical task verifier after the Agent exits.
 
-### 3. Evolve a Skill from zero
+### 3. Evolve a Skill from scratch
 
 Evolution starts with the task's background document and an empty Skill
 directory. Each ground-truth intervention launches a fresh Skill-only Agent.
